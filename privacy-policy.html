@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>AutoResto Privacy Policy</title>
+    <meta
+      name="description"
+      content="How the AutoResto Android app handles your information."
+    />
+    <style>
+      :root {
+        --bg: #f6f7f9;
+        --surface: #ffffff;
+        --ink: #1a2130;
+        --muted: #566074;
+        --line: #dde1e8;
+        --accent: #1d4ed8;
+        --note: #eef3ff;
+        color-scheme: light dark;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #12161f;
+          --surface: #1a2030;
+          --ink: #e8ebf2;
+          --muted: #a2abbd;
+          --line: #2c3548;
+          --accent: #8fb0ff;
+          --note: #1d2740;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-padding-top: 1rem;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          17px/1.65 system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          "Helvetica Neue",
+          Arial,
+          sans-serif;
+        padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px)
+          env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+      }
+      main {
+        max-width: 44rem;
+        margin: 0 auto;
+        padding: 2.5rem 1.25rem 4rem;
+      }
+      header {
+        margin-bottom: 2rem;
+      }
+      h1 {
+        font-size: 2.1rem;
+        line-height: 1.2;
+        margin: 0 0 0.5rem;
+        letter-spacing: -0.01em;
+      }
+      .meta {
+        color: var(--muted);
+        margin: 0;
+        font-size: 0.95rem;
+      }
+      .summary {
+        background: var(--note);
+        border-left: 4px solid var(--accent);
+        border-radius: 6px;
+        padding: 1rem 1.25rem;
+        margin: 0 0 2.25rem;
+      }
+      .summary p {
+        margin: 0;
+      }
+      section {
+        padding: 1.5rem 0;
+        border-top: 1px solid var(--line);
+      }
+      h2 {
+        font-size: 1.3rem;
+        line-height: 1.3;
+        margin: 0 0 0.75rem;
+      }
+      p {
+        margin: 0 0 0.9rem;
+      }
+      ul {
+        margin: 0 0 0.9rem;
+        padding-left: 1.25rem;
+      }
+      li {
+        margin-bottom: 0.55rem;
+      }
+      a {
+        color: var(--accent);
+        text-underline-offset: 3px;
+      }
+      a:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 2px;
+        border-radius: 2px;
+      }
+      footer {
+        color: var(--muted);
+        font-size: 0.9rem;
+        border-top: 1px solid var(--line);
+        padding-top: 1.25rem;
+      }
+      @media (max-width: 480px) {
+        body {
+          font-size: 16px;
+        }
+        h1 {
+          font-size: 1.7rem;
+        }
+        main {
+          padding-top: 1.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>AutoResto Privacy Policy</h1>
+        <p class="meta">
+          Effective date: 27 November 2026 &middot; App: AutoResto for Android
+        </p>
+      </header>
+
+      <div class="summary">
+        <p>
+          AutoResto has no advertising, analytics or tracking SDKs and does not
+          operate its own server. It does its work on your phone. Your WebEtu
+          username and password stay on your device, and AutoResto enters them
+          into the WebEtu app only when you ask it to book for you.
+        </p>
+      </div>
+
+      <section>
+        <h2>About this policy</h2>
+        <p>
+          This policy explains how the AutoResto Android app
+          (&ldquo;AutoResto&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) handles
+          information when you use it. It applies to the current version of the
+          app.
+        </p>
+      </section>
+
+      <section>
+        <h2>Information the app handles</h2>
+        <ul>
+          <li>
+            <strong>WebEtu login credentials.</strong> If you choose to save
+            them, your username and password are stored on your device with Expo
+            SecureStore, which uses Android&rsquo;s secure storage. AutoResto
+            never sends them to an AutoResto server.
+          </li>
+          <li>
+            <strong>Device unlock setting.</strong> In Settings you can choose
+            whether booking asks for your fingerprint or screen lock before it
+            uses your saved credentials. You can change this choice at any time.
+            If you turn the unlock off, booking starts without a prompt.
+          </li>
+          <li>
+            <strong>Your plan and booking data.</strong> AutoResto stores the
+            restaurant list it imports from WebEtu, your weekly meal plan, your
+            reminder times, and the list of booking batches you created, with
+            their dates and meals. This data is kept in the app&rsquo;s private
+            storage on your device.
+          </li>
+          <li>
+            <strong>Information shown in WebEtu.</strong> The app uses
+            Android&rsquo;s Accessibility Service to read the WebEtu screens it
+            is working on and to tap and type in them (see the next section).
+            This information is processed on your device and is not sent to us.
+          </li>
+          <li>
+            <strong>Notifications.</strong> AutoResto schedules reminders to
+            book your next meals. They are created on your device and do not use
+            a push-notification server.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>How the Accessibility Service is used</h2>
+        <p>
+          AutoResto asks you to turn on its Accessibility Service in Android
+          settings. It is used for one purpose: to operate the WebEtu app for
+          you, by opening it, signing in, importing your restaurant list,
+          choosing dates, restaurants and meals, and confirming the reservations
+          you asked for. The service is limited to the WebEtu app. It does not
+          read other apps, record your screen, or collect information to build
+          profiles. You can turn the service off at any time in Android&rsquo;s
+          Accessibility settings.
+        </p>
+      </section>
+
+      <section>
+        <h2>How information is used</h2>
+        <p>
+          Information is used only to run the app&rsquo;s features: saving your
+          plan and preferences, keeping your credentials when you opt in,
+          carrying out the bookings you start, and scheduling reminders.
+        </p>
+      </section>
+
+      <section>
+        <h2>Sharing and third parties</h2>
+        <p>
+          AutoResto does not run a backend and does not sell, rent or share your
+          personal information. It contains no advertising or analytics SDKs.
+        </p>
+        <p>
+          When AutoResto signs in for you, it types your credentials into the
+          WebEtu app, exactly as if you had entered them yourself. WebEtu is a
+          separate service run by its own provider, which handles that
+          information under its own terms. AutoResto does not control
+          WebEtu&rsquo;s data practices and is not affiliated with or endorsed
+          by WebEtu or its operator.
+        </p>
+      </section>
+
+      <section>
+        <h2>Retention and deletion</h2>
+        <p>
+          Information stays on your device until you delete it or remove the
+          app. You can delete your saved credentials with the Delete button in
+          Settings, or clear AutoResto&rsquo;s data in Android&rsquo;s app
+          settings. Uninstalling the app removes its locally stored data in the
+          way Android normally does. AutoResto is set not to take part in
+          Android&rsquo;s cloud backup, so its data is not copied to your Google
+          account.
+        </p>
+      </section>
+
+      <section>
+        <h2>Security</h2>
+        <p>
+          Saved credentials are protected by Android&rsquo;s secure storage.
+          Please protect your phone with a screen lock and avoid sharing access
+          to it. No method of electronic storage is completely secure.
+        </p>
+      </section>
+
+      <section>
+        <h2>Children</h2>
+        <p>
+          AutoResto is not designed for children and does not knowingly collect
+          personal information from them.
+        </p>
+      </section>
+
+      <section>
+        <h2>Changes to this policy</h2>
+        <p>
+          We may update this policy when the app&rsquo;s features or data
+          practices change. If advertising, analytics, a backend service or
+          other third-party SDKs are added in a future version, we will update
+          this policy to name the providers, the information involved and the
+          purposes before that version is released.
+        </p>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>
+          For privacy questions or requests, contact the AutoResto developer at:
+          medali0000111@gmail.com
+        </p>
+      </section>
+
+      <footer>&copy; 2026 AutoResto. Effective 27 November 2026.</footer>
+    </main>
+  </body>
+</html>
